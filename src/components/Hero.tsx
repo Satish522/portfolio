@@ -1,30 +1,16 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Download, Mail, Linkedin, Github, ArrowRight, Sparkles, Code, Zap } from 'lucide-react';
+import { Download, Mail, Linkedin, Github, ArrowRight, Sparkles, Zap } from 'lucide-react';
 
 const Hero: React.FC = () => {
   return (
     <section className="hero-section relative overflow-hidden">
-      {/* Background Pattern */}
+      {/* Background Pattern - static */}
       <div className="absolute inset-0 bg-gradient-to-br from-accent-primary/20 via-transparent to-accent-secondary/20" />
       
-      {/* Floating Elements */}
-      <motion.div
-        className="absolute top-20 left-10 w-20 h-20 bg-accent-primary/10 rounded-full blur-xl"
-        animate={{ 
-          y: [0, -20, 0],
-          opacity: [0.3, 0.6, 0.3]
-        }}
-        transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-      />
-      <motion.div
-        className="absolute top-40 right-20 w-32 h-32 bg-accent-secondary/10 rounded-full blur-xl"
-        animate={{ 
-          y: [0, 30, 0],
-          opacity: [0.2, 0.5, 0.2]
-        }}
-        transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
-      />
+      {/* Static decorative orbs - no animation */}
+      <div className="absolute top-20 left-10 w-20 h-20 bg-accent-primary/10 rounded-full blur-xl pointer-events-none" />
+      <div className="absolute top-40 right-20 w-32 h-32 bg-accent-secondary/10 rounded-full blur-xl pointer-events-none" />
       
       <div className="container relative z-10">
         <div className="grid lg:grid-cols-2 gap-16 items-center min-h-screen py-20">
@@ -109,7 +95,7 @@ const Hero: React.FC = () => {
               <span className="text-sm text-tertiary">Follow me:</span>
               <div className="flex gap-4">
                 <a 
-                  href="https://linkedin.com" 
+                  href="https://www.linkedin.com/in/satish-subudhi-6b958551/" 
                   target="_blank" 
                   rel="noopener noreferrer" 
                   className="p-2 bg-glass rounded-lg border border-primary/20 text-tertiary hover:text-accent-primary hover:border-accent-primary/30 transition-all duration-300"
@@ -117,7 +103,7 @@ const Hero: React.FC = () => {
                   <Linkedin size={20} />
                 </a>
                 <a 
-                  href="https://github.com" 
+                  href="https://github.com/Satish522" 
                   target="_blank" 
                   rel="noopener noreferrer" 
                   className="p-2 bg-glass rounded-lg border border-primary/20 text-tertiary hover:text-accent-primary hover:border-accent-primary/30 transition-all duration-300"
@@ -128,75 +114,58 @@ const Hero: React.FC = () => {
             </motion.div>
           </motion.div>
 
-          {/* Right Content - Floating Cards */}
+          {/* Right Content - Static layout, no overlapping */}
           <motion.div
             initial={{ opacity: 0, x: 50 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8, delay: 0.4 }}
-            className="relative lg:h-[600px] flex items-center justify-center"
+            className="relative flex flex-col items-center justify-center gap-4 py-8"
           >
-            {/* Main Floating Card */}
-            <motion.div
-              className="glass-card p-8 max-w-sm text-center float-animation"
-              whileHover={{ scale: 1.05 }}
-              transition={{ type: "spring", stiffness: 300 }}
-            >
-              <div className="w-20 h-20 bg-accent-gradient rounded-full flex items-center justify-center mx-auto mb-6">
-                <Code size={32} className="text-white" />
+            {/* Main Card with profile photo - compact */}
+            <div className="glass-card p-5 max-w-xs text-center w-full">
+              <div className="w-16 h-20 mx-auto mb-4 rounded overflow-hidden border-2 border-accent-primary/20 shadow-md flex-shrink-0">
+                <img
+                  src={`${process.env.PUBLIC_URL}/favicon.png`}
+                  alt="Satish"
+                  width={100}
+                  height={120}
+                  className="rounded-lg object-cover object-top"
+                />
               </div>
-              <h3 className="text-xl font-bold text-primary mb-3">Full-Stack Developer</h3>
-              <p className="text-tertiary text-sm leading-relaxed">
-                Specializing in React, Node.js, and cloud-native solutions with a focus on 
+              <h3 className="text-lg font-bold text-primary mb-2">Backend Developer</h3>
+              <p className="text-tertiary text-xs leading-relaxed">
+                Specializing in Java, Spring Boot, Microservices, Kafka and cloud based solutions with a focus on 
                 scalable architecture and exceptional user experiences.
               </p>
-            </motion.div>
+            </div>
 
-            {/* Floating Stats */}
-            <motion.div
-              className="absolute top-10 right-0 glass-card p-4 text-center"
-              animate={{ y: [0, -10, 0] }}
-              transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
-            >
-              <div className="text-2xl font-bold text-accent-primary">12+</div>
-              <div className="text-xs text-tertiary">Years Experience</div>
-            </motion.div>
+            {/* Stats - static row, no overlap */}
+            <div className="flex flex-wrap justify-center gap-3 w-full max-w-xs">
+              <div className="glass-card p-3 text-center flex-1 min-w-[90px]">
+                <div className="text-xl font-bold text-accent-primary">13+</div>
+                <div className="text-xs text-tertiary">Years Experience</div>
+              </div>
+              <div className="glass-card p-3 text-center flex-1 min-w-[90px]">
+                <div className="text-xl font-bold text-accent-secondary">20+</div>
+                <div className="text-xs text-tertiary">Projects Delivered</div>
+              </div>
+            </div>
 
-            <motion.div
-              className="absolute bottom-20 left-0 glass-card p-4 text-center"
-              animate={{ y: [0, 10, 0] }}
-              transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-            >
-              <div className="text-2xl font-bold text-accent-secondary">50+</div>
-              <div className="text-xs text-tertiary">Projects Delivered</div>
-            </motion.div>
-
-            {/* Tech Stack Indicator */}
-            <motion.div
-              className="absolute bottom-10 right-10 flex items-center gap-2 bg-glass px-3 py-2 rounded-full border border-primary/20"
-              animate={{ scale: [1, 1.05, 1] }}
-              transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
-            >
+            {/* Tech Stack - static */}
+            <div className="flex items-center gap-2 bg-glass px-3 py-2 rounded-full border border-primary/20">
               <Zap size={16} className="text-accent-primary" />
               <span className="text-xs font-medium text-primary">Modern Tech Stack</span>
-            </motion.div>
+            </div>
           </motion.div>
         </div>
       </div>
 
-      {/* Scroll Indicator */}
-      <motion.div
-        className="absolute bottom-8 left-1/2 transform -translate-x-1/2"
-        animate={{ y: [0, 10, 0] }}
-        transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
-      >
+      {/* Scroll Indicator - static */}
+      <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2">
         <div className="w-6 h-10 border-2 border-primary/30 rounded-full flex justify-center">
-          <motion.div
-            className="w-1 h-3 bg-accent-primary rounded-full mt-2"
-            animate={{ y: [0, 12, 0] }}
-            transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
-          />
+          <div className="w-1 h-3 bg-accent-primary rounded-full mt-2" />
         </div>
-      </motion.div>
+      </div>
     </section>
   );
 };
