@@ -1,46 +1,99 @@
-# Getting Started with Create React App
+# Satish Subudhi - Portfolio
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, responsive portfolio website showcasing 12+ years of software engineering experience.
 
-## Available Scripts
+## 🚀 Features
 
-In the project directory, you can run:
+- **Modern Design**: Clean, professional design with smooth animations
+- **Responsive Layout**: Optimized for all devices and screen sizes
+- **Interactive Components**: Engaging user experience with Framer Motion
+- **Professional Sections**: Hero, About, Experience, Skills, Projects, and Contact
+- **Performance Optimized**: Built with React and TypeScript for optimal performance
 
-### `npm start`
+## 🛠️ Technologies Used
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+- **Frontend**: React 18, TypeScript
+- **Styling**: Tailwind CSS
+- **Animations**: Framer Motion
+- **Icons**: Lucide React
+- **Build Tool**: Create React App
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+## 📱 Sections
 
-### `npm test`
+1. **Hero Section**: Introduction and call-to-action
+2. **About**: Personal story and highlights
+3. **Experience**: Professional journey and roles
+4. **Skills**: Technical expertise and proficiency levels
+5. **Projects**: Featured work and portfolio pieces
+6. **Contact**: Get in touch form and information
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 🚀 Getting Started
 
-### `npm run build`
+### Prerequisites
+- Node.js (v14 or higher)
+- npm or yarn
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### Installation
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+1. Clone the repository:
+```bash
+git clone <repository-url>
+cd satish-portfolio
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+2. Install dependencies:
+```bash
+npm install
+```
 
-### `npm run eject`
+3. Start the development server:
+```bash
+npm start
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+4. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Build for Production
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+```bash
+npm run build
+```
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+## 📁 Project Structure
 
-## Learn More
+```
+src/
+├── components/          # React components
+│   ├── Header.tsx      # Navigation header
+│   ├── Hero.tsx        # Hero section
+│   ├── About.tsx       # About section
+│   ├── Experience.tsx  # Experience section
+│   ├── Skills.tsx      # Skills section
+│   ├── Projects.tsx    # Projects section
+│   ├── Contact.tsx     # Contact section
+│   └── Footer.tsx      # Footer
+├── App.tsx             # Main app component
+├── index.tsx           # Entry point
+└── index.css           # Global styles and Tailwind
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 🎨 Customization
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+- Update personal information in component files
+- Modify colors in `tailwind.config.js`
+- Add/remove sections as needed
+- Customize animations in Framer Motion components
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
+
+## 🤝 Contact
+
+- **Name**: Satish Subudhi
+- **Email**: satish.subudhi@email.com
+- **Experience**: 12+ years in Software Engineering
+
+---
+
+Built with ❤️ using React and modern web technologies.
